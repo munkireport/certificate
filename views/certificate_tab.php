@@ -1,4 +1,15 @@
-<h2 data-i18n="certificate.title"></h2>
+
+<div id="lister" style="font-size: large; float: right;">
+    <a href="/show/listing/certificate/certificate" title="List">
+        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
+    </a>
+</div>
+<div id="report_btn" style="font-size: large; float: right;">
+    <a href="/show/report/certificate/certificate" title="Report">
+        <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
+    </a>
+</div>
+<h2><i class="fa fa-certificate"></i> <span data-i18n="certificate.title"></span></h2>
 
 <table id="cert-table" class="table table-condensed table-striped">
     <thead>

@@ -2,6 +2,7 @@ type: button
 widget_id: certificate-expiration-widget
 api_url: /module/certificate/get_stats
 i18n_title: certificate.title
+i18n_tooltip: certificate.tooltips.certificate
 icon: fa-certificate
 listing_link: /show/listing/certificate/certificate
 i18n_empty_result: certificate.nocertificate
@@ -9,12 +10,15 @@ buttons:
   - label: expired
     i18n_label: certificate.expired
     class: btn-danger 
+    search_component: certificate_expired
     hide_when_zero: True
   - label: soon
     i18n_label: certificate.soon
     class: btn-warning
+    search_component: certificate_soon
     hide_when_zero: True
   - label: ok
     i18n_label: certificate.ok
     class: btn-success
+    search_component: certificate_ok
     hide_when_zero: True
