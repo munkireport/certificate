@@ -9,7 +9,7 @@ table:
   - column: reportdata.serial_number
     i18n_header: serial
   - {i18n_header: certificate.commonname, column: certificate.cert_cn}
-  - {i18n_header: certificate.expires, column: certificate.cert_exp_time, formatter: format_certificate_relative_expiration_date}
+  - {i18n_header: certificate.expires, column: certificate.cert_exp_time, formatter: format_certificate_relative_expiration_date, filter: certificate_expiration_filter}
   - {i18n_header: certificate.expiration_date, column: certificate.cert_exp_time, formatter: format_certificate_expiration_date}
   - {i18n_header: certificate.issuer, column: certificate.issuer}
   - {i18n_header: certificate.location, column: certificate.cert_location}
