@@ -1,5 +1,5 @@
 
-<h2><span data-i18n="certificate.title"></span></h2>
+<h2 data-i18n="certificate.title"></h2>
 
 <table id="cert-table" class="table table-condensed table-striped">
     <thead>
