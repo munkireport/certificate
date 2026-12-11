@@ -13,5 +13,9 @@
     "soon": "< 1 Month",
     "multiple_errors": "Multiple certificate errors",
     "multiple_warnings": "Multiple certificate warnings",
-    "title": "Certificates"
+    "title": "Certificates",
+    "tooltips": {
+        "certificate_group": "Certificate common name and client count.",
+        "certificate": "Certificate expiry: red expired, yellow soon, green OK."
+    }
 }
